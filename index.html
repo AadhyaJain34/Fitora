@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Fitness Tracker</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <!-- Navbar Starts -->
+
+    <nav>
+
+    <div class="logo">
+        FitTrack
+    </div>
+
+    <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+
+        <li><a href="programs.html?type=workout">Workout Plans</a></li>
+
+        <li><a href="programs.html?type=nutrition">Nutrition</a></li>
+
+        <li><a href="programs.html?type=bmi">BMI Calculator</a></li>
+
+        <li><a href="#about">About</a></li>
+
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+
+    <button onclick="window.location.href='login.html'">
+        Login
+    </button>
+
+</nav>
+
+<div class="home" id="home">
+<section class="hero">
+
+    <div class="overlay"></div>
+
+    <div class="hero-content">
+
+        <div class="hero-text">
+
+            <h1>
+                Transform Your <span>Fitness Journey</span>
+            </h1>
+
+            <p>
+                Track workouts, monitor your nutrition, stay hydrated, and achieve your goals with one powerful fitness platform.
+            </p>
+
+            <div class="buttons">
+            
+            <button class="btn1" onclick="window.location.href='programs.html'"></button>
+             Get Started
+            </button>
+
+            <button class="btn2" onclick="learnMore()">
+             Learn More
+            </button>
+
+            </div>
+
+        </div>
+
+        <div class="hero-image">
+
+            <img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?w=700" alt="Fitness">
+
+        </div>
+
+    </div>
+
+</section>
+</div>
+<section class="programs">
+
+    <h2>Our Programs</h2>
+    <p class="program-subtitle">
+        Choose a workout program that matches your fitness goals.
+    </p>
+
+    <div class="program-container">
+        <a href="programs.html?type=workout" class="program-link">
+        <div class="program-card">
+            <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=600&q=80" alt="Strength Training">
+
+            <div class="program-content">
+                <h3>Strength Training</h3>
+                <p>Build muscle and improve your overall strength.</p>
+            </div>
+        </div>
+        </a>
+        <a href="programs.html?type=yoga" class="program-link">
+        <div class="program-card">
+            <img src="https://images.unsplash.com/photo-1506126613408-eca07ce68773?auto=format&fit=crop&w=600&q=80" alt="Yoga">
+
+            <div class="program-content">
+                <h3>Yoga</h3>
+                <p>Increase flexibility and maintain inner balance.</p>
+            </div>
+        </div>
+        </a>
+
+        <a href="programs.html?type=cardio" class="program-link">
+        <div class="program-card">
+            <img src="https://images.unsplash.com/photo-1517838277536-f5f99be501cd?auto=format&fit=crop&w=600&q=80" alt="Cardio">
+
+            <div class="program-content">
+                <h3>Cardio</h3>
+                <p>Boost endurance and improve heart health.</p>
+            </div>
+        </div>
+        </a>
+
+    </div>
+
+</section>
+<!-- Why FitTrack Section -->
+
+<section class="why-fittrack">
+
+    <h2>Why Choose FitTrack?</h2>
+
+    <p class="why-subtitle">
+        Everything you need to stay motivated and achieve your fitness goals in one place.
+    </p>
+
+    <div class="why-container">
+
+        <div class="why-card">
+
+            <img src="https://img.icons8.com/color/96/dumbbell.png" alt="Workout">
+
+            <h3>Personalized Workout Plans</h3>
+
+            <p>
+                Follow structured workout routines designed for beginners and fitness enthusiasts.
+            </p>
+
+        </div>
+
+        <div class="why-card">
+
+            <img src="https://img.icons8.com/color/96/calculator.png" alt="BMI">
+
+            <h3>BMI Calculator</h3>
+
+            <p>
+                Calculate your Body Mass Index instantly and understand your fitness level.
+            </p>
+
+        </div>
+
+        <div class="why-card">
+
+            <img src="https://img.icons8.com/color/96/meal.png" alt="Nutrition">
+
+            <h3>Nutrition Guidance</h3>
+
+            <p>
+                Learn healthy eating habits and maintain a balanced lifestyle.
+            </p>
+
+        </div>
+
+        <div class="why-card">
+
+            <img src="https://img.icons8.com/color/96/combo-chart.png" alt="Progress">
+
+            <h3>Progress Tracking</h3>
+
+            <p>
+                Monitor your improvement and stay motivated throughout your fitness journey.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+<!-- ================= About Us ================= -->
+
+<section class="about-section" id="about">
+
+    <div class="about-heading">
+
+        <h2>About FitTrack</h2>
+
+        <p>
+            FitTrack is a fitness platform created to help users build healthy habits through workout planning,
+            nutrition guidance, BMI tracking, yoga and cardio recommendations.
+        </p>
+
+    </div>
+
+    <div class="about-cards">
+
+        <div class="about-card">
+
+            <div class="icon">🎯</div>
+
+            <h3>Our Mission</h3>
+
+            <p>
+                To make fitness simple and accessible by providing useful tools that help users stay active and healthy.
+            </p>
+
+        </div>
+
+        <div class="about-card">
+
+            <div class="icon">💚</div>
+
+            <h3>Our Vision</h3>
+
+            <p>
+                We aim to encourage a healthy lifestyle where everyone can achieve their fitness goals step by step.
+            </p>
+
+        </div>
+
+        <div class="about-card">
+
+            <div class="icon">🚀</div>
+
+            <h3>Why FitTrack?</h3>
+
+            <p>
+                BMI Calculator, Nutrition Planner, Workout Plans, Yoga Guidance and Cardio Exercises — all in one place.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+<!-- Contact -->
+
+<!-- ================= Contact ================= -->
+
+<section class="contact-section" id="contact">
+
+    <div class="contact-title">
+
+        <h2>Contact Us</h2>
+
+        <p>
+            Have questions or suggestions? We'd love to hear from you.
+        </p>
+
+    </div>
+
+    <div class="contact-container">
+
+        <div class="contact-info">
+
+    <h3>Get In Touch</h3>
+
+    <p>
+        I'd love to hear your feedback or discuss fitness and web development projects.
+    </p>
+
+    <div class="contact-item">
+        <strong>📧 Email</strong>
+        <p><a href="mailto:aadhyajain34@gmail.com">aadhyajain34@gmail.com</a></p>
+    </div>
+
+    <div class="contact-item">
+        <strong>💻 GitHub</strong>
+        <p> <a href="https://github.com/AadhyaJain34" target="_blank">github.com/AadhyaJain34 </a></p>
+    </div>
+
+    <div class="contact-item">
+        <strong>🔗 LinkedIn</strong>
+        <p><a href="https://www.linkedin.com/in/aadhya-jain-870a5531b" target="_blank">linkedin.com/in/aadhya-jain-870a5531b</a></p>
+    </div>
+
+</div>
+
+        <div class="contact-form">
+
+            <form id="contactForm">
+
+                <input
+                    type="text"
+                    id="contactName"
+                    placeholder="Your Name"
+                    required
+                >
+
+                <input
+                    type="email"
+                    id="contactEmail"
+                    placeholder="Your Email"
+                    required
+                >
+
+                <textarea
+                    id="contactMessage"
+                    rows="6"
+                    placeholder="Your Message"
+                    required
+                ></textarea>
+
+                <button type="submit">
+                    Send Message
+                </button>
+
+            </form>
+
+        </div>
+
+    </div>
+
+</section>
+
+</body>
+<footer>
+
+    <p>
+
+        © 2026 FitTrack | Designed by Aadhya Jain
+
+    </p>
+
+</footer>
+
+<script src="script.js"></script>
+
+</html>

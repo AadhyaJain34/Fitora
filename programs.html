@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FitTrack Programs</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar">
+    <div class="logo">FitTrack</div>
+
+    <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+    </ul>
+</nav>
+
+<!-- ================= BMI ================= -->
+
+<section id="bmiSection" class="program-section">
+
+    <h1>BMI Calculator</h1>
+
+    <div class="program-box">
+
+        <input type="number" id="height" placeholder="Height (cm)">
+
+        <input type="number" id="weight" placeholder="Weight (kg)">
+
+        <button id="calculateBtn">Calculate BMI</button>
+
+        <p id="result"></p>
+
+    </div>
+
+</section>
+
+<!-- Login Popup -->
+
+<div class="modal" id="loginModal">
+
+    <div class="modal-content">
+
+        <span id="closeBtn">&times;</span>
+
+        <h2>Login Required</h2>
+
+        <input type="email" id="email" placeholder="Enter Email">
+
+        <input type="password" id="password" placeholder="Enter Password">
+
+        <button id="loginBtn">Login</button>
+
+    </div>
+
+</div>
+
+<!-- ================= Nutrition ================= -->
+
+<section id="nutritionSection" class="program-section">
+
+    <h1>Nutrition Planner</h1>
+
+    <div class="program-box">
+
+        <h2>Choose Your Goal</h2>
+
+        <select id="goalSelect">
+
+            <option value="">Select Goal</option>
+            <option value="loss">Weight Loss</option>
+            <option value="gain">Muscle Gain</option>
+            <option value="maintain">Maintain Fitness</option>
+
+        </select>
+
+        <button onclick="showDiet()">Show Diet Plan</button>
+
+    </div>
+
+    <section id="dietPlan" class="diet-plan"></section>
+
+</section>
+
+<!-- ================= Workout ================= -->
+
+<!-- ================= Strength Training ================= -->
+
+<section id="workoutSection" class="program-section">
+
+    <h1>Strength Training Planner</h1>
+
+    <p class="workout-subtitle">
+        Select your fitness goal and experience level to generate a workout plan.
+    </p>
+
+    <div class="program-box">
+
+        <label><strong>Fitness Goal</strong></label>
+
+        <select id="workoutGoal">
+
+            <option value="">Select Goal</option>
+            <option value="muscle">Muscle Gain</option>
+            <option value="strength">Increase Strength</option>
+            <option value="weightloss">Weight Loss</option>
+
+        </select>
+
+        <label><strong>Experience Level</strong></label>
+
+        <select id="workoutLevel">
+
+            <option value="">Select Level</option>
+            <option value="beginner">Beginner</option>
+            <option value="intermediate">Intermediate</option>
+            <option value="advanced">Advanced</option>
+
+        </select>
+
+        <button onclick="showWorkout()">
+            Generate Workout Plan
+        </button>
+
+    </div>
+
+    <div id="workoutPlan" class="workout-plan"></div>
+
+</section>
+<!-- ================= Yoga ================= -->
+
+<section id="yogaSection" class="program-section">
+
+    <h1>Yoga Recommendation</h1>
+
+    <p class="yoga-subtitle">
+        Select the problem you're facing and we'll recommend suitable yoga poses.
+    </p>
+
+    <div class="yoga-grid">
+
+        <div class="yoga-problem" data-problem="backpain">
+            🦴
+            <h3>Back Pain</h3>
+        </div>
+
+        <div class="yoga-problem" data-problem="neckpain">
+            😣
+            <h3>Neck Pain</h3>
+        </div>
+
+        <div class="yoga-problem" data-problem="stress">
+            😫
+            <h3>Stress</h3>
+        </div>
+
+        <div class="yoga-problem" data-problem="anxiety">
+            😰
+            <h3>Anxiety</h3>
+        </div>
+
+        <div class="yoga-problem" data-problem="sleep">
+            😴
+            <h3>Better Sleep</h3>
+        </div>
+
+        <div class="yoga-problem" data-problem="weightloss">
+            ⚖️
+            <h3>Weight Loss</h3>
+        </div>
+
+        <div class="yoga-problem" data-problem="diabetes">
+            🩺
+            <h3>Diabetes</h3>
+        </div>
+
+        <div class="yoga-problem" data-problem="flexibility">
+            🤸
+            <h3>Flexibility</h3>
+        </div>
+
+    </div>
+
+    <div id="yogaResult" class="yoga-result">
+
+        <h2>
+            👆 Select any problem to see yoga recommendations.
+        </h2>
+
+    </div>
+
+</section>
+
+<!-- ================= Cardio ================= -->
+<!-- ================= CARDIO ================= -->
+
+<section id="cardioSection" class="program-section">
+
+    <h1>Cardio Planner</h1>
+
+    <p class="cardio-subtitle">
+        Select your fitness goal to get a recommended cardio routine.
+    </p>
+
+    <div class="program-box">
+
+        <label><strong>Fitness Goal</strong></label>
+
+        <select id="cardioGoal">
+
+            <option value="">Select Goal</option>
+
+            <option value="weightloss">Weight Loss</option>
+
+            <option value="endurance">Increase Endurance</option>
+
+            <option value="heart">Heart Health</option>
+
+            <option value="fitness">Stay Fit</option>
+
+        </select>
+
+        <button onclick="showCardio()">
+            Show Cardio Plan
+        </button>
+
+    </div>
+
+    <div id="cardioPlan" class="cardio-plan">
+
+    </div>
+
+</section>
+
+<script src="script.js"></script>
+
+</body>
+</html>
